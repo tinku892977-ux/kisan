@@ -1,0 +1,15 @@
+.env
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Uu]serSettings/
+/[Mm]emoryCaptures/
+/*.csproj
+/*.sln
+/*.suo
+/*.user
+/*.unitypackage
+*.apk
+
