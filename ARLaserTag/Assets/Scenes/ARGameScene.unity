@@ -1,0 +1,226 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!29 &1
+Scene:
+  m_ObjectHideFlags: 0
+  m_PrefabParent: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_Name: ARGameScene
+  m_RootGameObjects: 0
+--- !u!1001 &4400000
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  m_PrefabParent: {fileID: 0}
+  m_PrefabInternal: {fileID: 0}
+  m_RootGameObject: 0
+--- !u!1 &4400001
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 4400000}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Layer: 0
+  m_IsActive: 1
+--- !u!114 &4400002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 4400000}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Camera
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!81 &4400003
+AudioListener:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 4400000}
+  m_PrefabAsset: {fileID: 0}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!20 &4400004
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 4400000}
+  m_PrefabAsset: {fileID: 0}
+  m_Name:
+  m_EditorClassIdentifier:
+  m_ClearFlags: 1
+  m_NormalizedPortRect: {x: 0, y: 0, width: 1, height: 1}
+  m_NearClipPlane: 0.1
+  m_FarClipPlane: 1000
+  m_FOV: 60
+  m_Orthographic: 0
+  m_OrthographicSize: 5
+  m_Depth: 0
+  m_CullingMask: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 0
+  m_AllowMSAA: 1
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 1
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!1 &4400005
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UI Canvas
+  m_TagString: Untagged
+  m_Layer: 5
+  m_IsActive: 1
+--- !u!114 &4400006
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Canvas
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400007
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: MainMenu
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: LobbyMenu
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400009
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UIManager
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400010
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: NetworkManager
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400011
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GameManager
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ARCameraSetup
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400013
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ARLaserShoot
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400014
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: HitDetection
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PlayerController
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400016
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: WeaponData
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400017
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ItemPickup
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400018
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: PlayerData
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!1 &4400019
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: EventSystem
+  m_TagString: Untagged
+  m_Layer: 0
+  m_IsActive: 1
+--- !u!114 &4400020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: EventSystem
+  m_EditorClassIdentifier:
+  m_Enabled: 1
+--- !u!114 &4400021
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: StandaloneInputModule
+  m_EditorClassIdentifier:
+  m_Enabled: 1

@@ -9,11 +9,8 @@ public class BuildScript
         // Set Android as build target
         EditorUserBuildSettings.SwitchActiveBuildTarget(BuildTargetGroup.Android, BuildTarget.Android);
 
-        // Find all enabled scenes in the project
-        string[] scenes = EditorBuildSettings.scenes
-            .Where(s => s.enabled)
-            .Select(s => s.path)
-            .ToArray();
+        // Hardcoded scene list (no Editor available to populate EditorBuildSettings.scenes)
+        string[] scenes = { "Assets/Scenes/ARGameScene.unity" };
 
         // Build options
         BuildPlayerOptions buildPlayerOptions = new BuildPlayerOptions();
